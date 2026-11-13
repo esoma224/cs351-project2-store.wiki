@@ -19,6 +19,8 @@ DELETE /api/cart/:itemId
 POST /api/orders
 GET /api/orders
 GET /api/orders/:id
+
+
 To run locally Install dependencies in the frontend and backend directories
 Configure the backend environment variables, including the MongoDB connection string
 Start the backend then Start the React frontend in a separate terminal.
